@@ -31,16 +31,19 @@
 
 ### Featured Projects
 
+#### [CarbonPanel](https://github.com/leodenglovescode/CarbonPanel)
+**Lightweight self-hosted server monitoring panel.**
+* Real-time system metrics (CPU/GPU/RAM).
+* JWT & TOTP 2FA secured.
+* Android Pairing
+* Low Resource Usage
+* RAID Support
+* *Stack:* Vue + Vite (Frontend), Python + FastAPI (Backend), SQLite (DB)
+
 #### [llmgps](https://github.com/leodenglovescode/llmgps)
 **Smart routing and multi-LLM workspace.**
 * Designed for complex prompting, AI model comparisons, and agentic debating.
 * Focused on workspace efficiency and advanced routing logic.
-
-#### [CarbonPanel](https://github.com/leodenglovescode/CarbonPanel)
-**Lightweight self-hosted server monitoring panel.**
-* Real-time system metrics (CPU/GPU/RAM) via WebSockets.
-* JWT & TOTP 2FA secured.
-* *Stack:* Vue + Vite (Frontend), Python + FastAPI (Backend), SQLite (DB)
 
 ---
 
