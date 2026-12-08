@@ -35,10 +35,16 @@
 **Lightweight self-hosted server monitoring panel.**
 * Real-time system metrics (CPU/GPU/RAM).
 * JWT & TOTP 2FA secured.
-* Android Pairing
+* Android Pairing (App)
 * Low Resource Usage
 * RAID Support
-* *Stack:* Vue + Vite (Frontend), Python + FastAPI (Backend), SQLite (DB)
+* Free, open source, no ads forever
+
+#### [UltimateIMS](https://github.com/leodenglovescode/ultimateims)
+**App that enables functions for Google Pixels in unsupported regions**
+* Enable unsupported functions like 5G SA/NSA, VoLTE, and SIM regions.
+* Modern Material 3 UI / Glass Theme
+* Multiple backends supported (Shizuku / Wireless ADB / Rooted Devices)
 
 #### [llmgps](https://github.com/leodenglovescode/llmgps)
 **Smart routing and multi-LLM workspace.**
