@@ -33,8 +33,9 @@
 
 #### [CarbonPanel](https://github.com/leodenglovescode/CarbonPanel)
 **Lightweight self-hosted server monitoring panel.**
-* Real-time system metrics (CPU/GPU/RAM).
+* Real-time system metrics (CPU/GPU/RAM/Networks/Temperatures/Disks).
 * JWT & TOTP 2FA secured.
+* Passkey Support
 * Android Pairing (App)
 * Low Resource Usage
 * RAID Support
